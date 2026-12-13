@@ -37,13 +37,13 @@ ElevateLabs-Task-1/
 1. Clone this repository:
 
 ```bash
-git clone ElevateLabs-Python-Task-1
+git clone https://github.com/ParthDYP/ElevateLabs-Python-Task-1.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd ElevateLabs-Task-1
+cd ElevateLabs-Python-Task-1
 ```
 
 3. Run the Python file:
